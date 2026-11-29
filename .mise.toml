@@ -103,6 +103,10 @@ run = "redocly lint apps/web/openapi.json"
 description = "Fail when the OpenAPI document breaks clients of main's; OPENAPI_BASE sets another base"
 run = "scripts/openapi-breaking.sh"
 
+[tasks."docs:check"]
+description = "Fail when the versioned architecture and public API docs drift from the code"
+run = "node apps/web/scripts/check-docs.mts"
+
 [tasks."workflows:lint"]
 description = "Lint the GitHub workflows and repository shell scripts"
 # Offline, so a GitHub token in the shell does not add checks that CI does not run.
@@ -179,6 +183,7 @@ run = [
   "mise run test",
   "mise run openapi:lint",
   "mise run openapi:breaking",
+  "mise run docs:check",
   "mise run sdk:check",
   "mise run build",
   "mise run vitals:static",

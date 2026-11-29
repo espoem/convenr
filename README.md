@@ -2,7 +2,7 @@
 
 Find a time that works for a whole group. Free, without ads or trackers, and usable without an account by the organizer and by everyone who responds.
 
-An organizer creates an event as a grid of days and times or as a poll of a few hand-picked times, and shares its link. Everyone marks when they can, or can if need be, and the organizer picks the final time, which people add to their calendars. The pages are in Czech and English, and a public API with TypeScript and Python SDKs does the same. The plan is in the [roadmap](docs/roadmap.md), the rules are in the [specifications](docs/spec/), and the technology decisions are in the [ADRs](docs/adr/).
+An organizer creates an event as a grid of days and times or as a poll of a few hand-picked times, and shares its link. Everyone marks when they can, or can if need be, and the organizer picks the final time, which people add to their calendars. The pages are in Czech and English, and a public API with TypeScript and Python SDKs does the same. The plan is in the [roadmap](docs/roadmap.md), the rules are in the [specifications](docs/spec/), the technology decisions are in the [ADRs](docs/adr/), and the current design is in the [architecture](docs/architecture.md) and [public API](docs/public-api.md) documents.
 
 The four guides below run on a clone of this repository: [local development](#local-development), [local deployment](#local-deployment), [local API test](#local-api-test) and [local SDK usage](#local-sdk-usage).
 
